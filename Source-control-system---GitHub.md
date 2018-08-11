@@ -1,8 +1,4 @@
-1. **TFS**
-
-2. **SVN**
-
-3. **GitHub**
+**GitHub**
  
 *  A web-based hosting service for version control using Git. 
 *  Mostly used for computer code; offers the distributed version control and source code management (SCM) functionality of Git. 
