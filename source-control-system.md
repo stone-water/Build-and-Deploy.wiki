@@ -20,7 +20,7 @@
 * **Open a Pull Request** 
 -Pull Requests are useful for contributing to open source projects and for managing changes to shared repositories. If you're using a Fork & Pull Model, Pull Requests provide a way to notify project maintainers about the changes you'd like them to consider. If you're using a Shared Repository Model, Pull Requests help start code review and conversation about proposed changes before they're merged into the master branch.
 
-* **Push to your branch
+* **Push to your branch**
 
 * **Deploy**
 
